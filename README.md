@@ -17,7 +17,7 @@ One profile carries your context, agents, skills and keys, loaded with only what
 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae65c2bac0881918812c63246c7e6c9"><img src=".github/assets/buttons/chatgpt.png" alt="Add to ChatGPT" height="44"></a>
 <a href="https://hermes-agent.nousresearch.com/marketplace/proofable-mcp"><img src=".github/assets/buttons/hermes.png" alt="Add to Hermes" height="44"></a>
 
-One command adds Proofable to Claude Code, Codex, Cursor and VS Code on your machine:
+One command adds Proofable to Claude Code, Codex, Cursor and VS Code on your machine: <!-- language-gate: allow the hosts an install command supports -->
 
 ```bash
 npx -y @proofable/sdk setup
