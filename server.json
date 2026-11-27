@@ -72,7 +72,7 @@
     },
     {
       "name": "proofable_proofs_update",
-      "description": "Makes one change per call: an owner edit (title, tags and visibility together), a vote, or a comment. Owner edits need ownership; votes and comments need read access, and comments cannot be edited or deleted here. Making a shared proof private removes outside access, so confirm with the user first. In a job run, the agent needs manage_proofs. An owner edit writes metadata, then visibility; if visibility fails, the metadata change stays. To withdraw a proof everywhere, use proofable_proof_revoke."
+      "description": "Makes one change per call: an owner edit (title, tags and visibility together), a supersede correction, a vote, or a comment. A proof body never changes; to correct one, pass supersede with the new title or body and a successor is written that names this record as superseded and retires it from active readers. Owner edits need ownership; votes and comments need read access, and comments cannot be edited or deleted here. Making a shared proof private removes outside access, so confirm with the user first. In a job run, the agent needs manage_proofs. An owner edit writes metadata, then visibility; if visibility fails, the metadata change stays. To withdraw a proof everywhere, use proofable_proof_revoke."
     },
     {
       "name": "proofable_proof_revoke",
