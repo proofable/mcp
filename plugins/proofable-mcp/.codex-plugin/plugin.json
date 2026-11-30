@@ -29,8 +29,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Proofable",
-    "shortDescription": "Your AI knows your work and follows your rules.",
-    "longDescription": "One profile carries your context, agents, skills and keys into every AI tool you use. Each tool loads only what is true now, so answers come out right at a fraction of the tokens. Agents work inside the rules you set, use keys they never see, wait for you on irreversible actions, and leave a receipt you can check. Sign in once with your Proofable account.",
+    "shortDescription": "The trust harness for AI",
+    "longDescription": "Identity, context and control for any AI.\n\nProofable is the trust harness for AI. One profile gives every AI you use your context, gives each agent its own identity, and holds it to the limits you set. Portable proofs for people and AI mean you prove something once and it works in every tool you connect.\n\n- Context. Your rules and facts load into every AI, so you explain your work once.\n- Identity. Every agent gets its own identity and a named owner.\n- Control. You set what each agent may do and spend, and when its access ends. Each action is checked before it runs.\n- Portable proof. Prove you are a real person, or that you own a domain or an account, once. Reuse it everywhere.\n- A record. See what every agent did.\n\nStart here. Connect, sign in, and say \"Set up my first agent.\"\n\nBuilt for founders, small AI teams and solo builders who let agents do real work.\n\nSign-in is required. Your passwords and keys never go in the chat. Your records stay private, and nothing goes on a blockchain unless you ask.",
     "developerName": "Proofable",
     "category": "Developer Tools",
     "websiteURL": "https://proofable.me",
@@ -38,9 +38,9 @@
     "privacyPolicyURL": "https://proofable.me/privacy",
     "termsOfServiceURL": "https://proofable.me/terms",
     "defaultPrompt": [
-      "Check what my agents are allowed to do.",
-      "Reuse a proof I already have instead of verifying again.",
-      "Show my Proofable profile and what it can prove."
+      "Set up my first agent.",
+      "Show my profile and what I can do next.",
+      "Help me prove I'm a real person, once."
     ],
     "capabilities": [
       "code"
