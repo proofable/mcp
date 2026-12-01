@@ -29,8 +29,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Proofable",
-    "shortDescription": "The trust harness for AI",
-    "longDescription": "Identity, context and control for any AI.\n\nProofable is the trust harness for AI. One profile gives every AI you use your context, gives each agent its own identity, and holds it to the limits you set. Portable proofs for people and AI mean you prove something once and it works in every tool you connect.\n\n- Context. Your rules and facts load into every AI you connect.\n- Identity. Every agent gets its own identity and a named owner.\n- Control. You set what each agent may do and spend, and when its access ends. Each action is checked before it runs.\n- Portable proof. Prove you are a real person, or that you own a domain or an account, once. Reuse it everywhere.\n- A record. See what every agent did.\n\nStart here. Connect, sign in, and say \"Set up my first agent.\"\n\nBuilt for people and small teams who let agents do real work.\n\nSign-in is required. Your passwords and keys never go in the chat. Your records stay private, and nothing goes on a blockchain unless you ask.",
+    "shortDescription": "Context and control for any AI",
+    "longDescription": "Give ChatGPT your context and put your AI agents under your control. Proofable keeps one profile with your rules, your agents and your proofs, and every AI tool you connect works from it.\n\nSet up an agent: Give it a name, a job, and limits on what it may do and spend. Each agent gets its own identity and a named owner.\nHand off work: Give an agent a job, follow the run, and approve or stop it.\nBring your context: Rules and facts you save on your profile load here and in every other AI tool you connect.\nProve something once: Confirm you are a real person, or that you own a domain or an account, and reuse that proof everywhere.\nSee what happened: Read the record of what each agent did.\n\nSign-in is required. Your passwords and keys never go in the chat. Your records stay private unless you choose to share them.",
     "developerName": "Proofable",
     "category": "Developer Tools",
     "websiteURL": "https://proofable.me",
@@ -38,9 +38,9 @@
     "privacyPolicyURL": "https://proofable.me/privacy",
     "termsOfServiceURL": "https://proofable.me/terms",
     "defaultPrompt": [
-      "Set up my first agent.",
-      "Show my profile and what I can do next.",
-      "Help me prove I'm a real person."
+      "Have my agent research these five companies and report back.",
+      "Set up an agent that can post for me but asks before it spends.",
+      "Show me what my agents did this week."
     ],
     "capabilities": [
       "code"
