@@ -1,10 +1,8 @@
 {
   "name": "proofable",
   "owner": {
-    "name": "Proofable",
-    "url": "https://proofable.me"
+    "name": "Proofable"
   },
-  "logo": "./plugins/proofable-mcp/assets/icon.svg",
   "metadata": {
     "description": "Every AI tool you use knows your work and follows your rules, with a receipt for every action.",
     "version": "0.1.12"
