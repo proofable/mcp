@@ -40,7 +40,7 @@
   "tools": [
     {
       "name": "proofable_context",
-      "description": "Returns the signed-in profile: proof index (contextIndex), agents with their agentId and wallet, their permissions, credit balance and the available checks. Call it once, first; its IDs feed proofable_proofs_get, proofable_agent_mount and proofable_job_create. Read-only and free. Signed out, it returns the public check summary and how to sign in."
+      "description": "Returns the signed-in profile: profileFacts (the owner's canonical business record, body included), proof index (contextIndex), agents with their agentId and wallet, their permissions, credit balance and the available checks. Call it once, first; its IDs feed proofable_proofs_get, proofable_agent_mount and proofable_job_create. Read-only and free. Signed out, it returns the public check summary and how to sign in."
     },
     {
       "name": "proofable_verify_or_guide",
@@ -88,7 +88,7 @@
     },
     {
       "name": "proofable_agent_mount",
-      "description": "Returns an agent identity, permissions, instructions and skills for your client to follow; Proofable enforces the permission inside job runs. Returns identity, delegation, tools, resources and an enforce block (allowedActions, deniedActions, requiresHumanApproval). Read-only and free. Pass agentId, or agentWallet when the ID is unknown. To check permission only, use proofable_agent_link; to run work as the agent, use proofable_job_create; to add an agent, use proofable_agent_create."
+      "description": "Returns an agent identity, permissions, instructions and skills for your client to follow; Proofable enforces the permission inside job runs. Returns identity, delegation, tools, resources, ownerFacts (the owner's canonical business record) and an enforce block (allowedActions, deniedActions, requiresHumanApproval). Read-only and free. Pass agentId, or agentWallet when the ID is unknown. To check permission only, use proofable_agent_link; to run work as the agent, use proofable_job_create; to add an agent, use proofable_agent_create."
     },
     {
       "name": "proofable_job_create",
