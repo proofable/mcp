@@ -2,6 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/%40proofable%2Fmcp?label=%40proofable%2Fmcp&color=98C0EF)](https://www.npmjs.com/package/@proofable/mcp)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
+[![Proofable MCP on Glama](https://glama.ai/mcp/servers/proofable/mcp/badges/score.svg)](https://glama.ai/mcp/servers/proofable/mcp)
 
 Connect once, and every AI tool you use knows your work and follows your rules.
 
