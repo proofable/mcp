@@ -1,8 +1,8 @@
 {
   "name": "proofable-mcp",
   "displayName": "Proofable",
-  "description": "Every AI tool you use knows your work and follows your rules, with a receipt for every action.",
-  "version": "0.1.12",
+  "description": "Give every agent your context, its own identity and your limits, in every tool you run it in. You can see every action it took.",
+  "version": "0.1.13",
   "author": {
     "name": "Proofable"
   },
