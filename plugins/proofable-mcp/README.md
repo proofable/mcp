@@ -1,6 +1,6 @@
 # Proofable MCP plugin
 
-Give every agent your context, its own identity and your limits, in every tool you run it in. You can see every action it took.
+Connect once, and every AI tool you use knows your work and follows your rules.
 
 This plugin adds the hosted Proofable MCP server and the `proofable-setup`, `proofable-trust-workflow`, and `proofable-integrate` workflow skills. Install it, finish sign-in in your client, then ask:
 

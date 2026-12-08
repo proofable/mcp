@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 [![Proofable MCP on Glama](https://glama.ai/mcp/servers/proofable/mcp/badges/score.svg)](https://glama.ai/mcp/servers/proofable/mcp)
 
-Give every agent your context, its own identity and your limits, in every tool you run it in. You can see every action it took.
+Connect once, and every AI tool you use knows your work and follows your rules.
 
 One profile carries your context, agents, skills and keys, loaded with only what is true now. Each action is checked before it runs, and every job leaves a receipt you can check.
 
@@ -36,7 +36,6 @@ Or set up one client:
 | **VS Code** | [Install](https://vscode.dev/redirect/mcp/install?name=proofable&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.proofable.me%2Fmcp%22%7D) or [Insiders](https://insiders.vscode.dev/redirect/mcp/install?name=proofable&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.proofable.me%2Fmcp%22%7D&quality=insiders), then start it from the MCP server list |
 | **Hermes** | [Install from the catalog](https://hermes-agent.nousresearch.com/marketplace/proofable-mcp) or `hermes plugins install proofable-mcp`, then `hermes mcp add proofable --url https://mcp.proofable.me/mcp --auth oauth` and `hermes mcp login proofable` |
 | **Any other client** | Add `https://mcp.proofable.me/mcp` in its MCP settings, then sign in |
-| **Skills for any agent** | `npx skills add proofable/mcp` (Claude Code, Codex, Cursor, OpenClaw and other agents that read SKILL.md), or `hermes skills tap add proofable/mcp` in Hermes |
 
 ## First prompt
 
