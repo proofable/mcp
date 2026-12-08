@@ -1,7 +1,7 @@
 {
   "name": "proofable-mcp",
   "version": "0.1.13",
-  "description": "Give every agent your context, its own identity and your limits, in every tool you run it in. You can see every action it took.",
+  "description": "Give every agent your context, its own identity and your limits, in every tool you run it in.",
   "author": {
     "name": "Proofable",
     "url": "https://proofable.me"
