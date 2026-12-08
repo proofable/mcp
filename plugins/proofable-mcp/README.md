@@ -39,10 +39,7 @@ Keep one Proofable connection per client. Skip the manual `proofable` entry when
 
 ## What it connects to
 
-The plugin runs no local code. Its only network endpoint is the hosted Proofable MCP server, signed in with OAuth:
-
-- Claude Code and Cowork: `https://mcp.proofable.me/mcp/claude`, the same 18 tools as every other client.
-- Cursor and other clients: `https://mcp.proofable.me/mcp`.
+The plugin runs no local code. Its only network endpoint is the hosted Proofable MCP server at `https://mcp.proofable.me/mcp/claude`, signed in with OAuth. It serves the same 18 tools as `https://mcp.proofable.me/mcp`, the URL you add by hand in other clients.
 
 The skills are Markdown instructions. Tool calls send only the arguments you see to `mcp.proofable.me`; keys and passwords are never requested in chat.
 

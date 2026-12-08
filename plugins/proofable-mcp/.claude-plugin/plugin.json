@@ -15,12 +15,6 @@
   "supportUrl": "https://proofable.me/contact",
   "privacyPolicyUrl": "https://proofable.me/privacy",
   "termsOfServiceUrl": "https://proofable.me/terms",
-  "mcpServers": {
-    "proofable": {
-      "type": "http",
-      "url": "https://mcp.proofable.me/mcp/claude"
-    }
-  },
   "keywords": [
     "proofable",
     "mcp",

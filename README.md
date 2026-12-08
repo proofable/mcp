@@ -53,7 +53,7 @@ Check whether I already have the proof needed for this task. Reuse it if it qual
 
 ## What agents can do
 
-18 tools in every client and on every plan. The ChatGPT plugin carries 8 of them.
+18 tools in every client and on every plan. The ChatGPT plugin carries 14 of them.
 
 | Outcome | Tools |
 |---|---|

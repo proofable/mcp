@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Product release notes: [docs.proofable.me/changelog](https://docs.proofable.me/changelog).
 
+## [Unreleased]
+
+### Fixed
+
+- The Claude plugin connects to Proofable once, at `https://mcp.proofable.me/mcp/claude`, instead of registering the server twice.
+
 ## [0.1.12] - 2026-11-17
 
 ### Changed
