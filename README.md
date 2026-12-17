@@ -4,9 +4,9 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 [![Proofable MCP on Glama](https://glama.ai/mcp/servers/proofable/mcp/badges/score.svg)](https://glama.ai/mcp/servers/proofable/mcp)
 
-Connect once, and every AI tool you use knows your work and follows your rules.
+Own your intelligence in every tool.
 
-One profile carries your context, agents, skills and keys, loaded with only what is true now. Each action is checked before it runs, and every job leaves a receipt you can check.
+Carry your agents, current company memory (11x fewer tokens), vault-isolated keys across 1,700+ apps, and hard spend and permission limits into every MCP client. Swap models without starting over, block unauthorized tool calls before they fire (62% fewer landed prompt injections on AgentDojo, 48/48 on AgentGovBench), and verify every run offline in 4.1 ms with CAIP-380 and FIPS 204 ML-DSA-65 receipts. [Benchmarks](https://docs.proofable.me/benchmark) | [Enterprise](https://docs.proofable.me/enterprise)
 
 <p align="center"><img src=".github/assets/in-use.webp" width="880" alt="Claude, ChatGPT and Cursor side by side, each using Proofable. Claude picks up the launch from your current notes, rules and agents with your keys kept in the vault. ChatGPT returns only the current discount rule. Cursor has the Release Manager agent publish the pricing page within its limits and saves a receipt."></p>
 
