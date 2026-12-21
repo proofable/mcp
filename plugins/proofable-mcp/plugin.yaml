@@ -1,0 +1,7 @@
+name: proofable-mcp
+version: 0.1.12
+description: "Loads the project's Proofable runtime mount into the Hermes session prompt, with the Proofable MCP connection and workflow skills."
+author: "Proofable"
+homepage: https://docs.proofable.me/mcp/setup
+repository: https://github.com/proofable/mcp
+license: Apache-2.0
