@@ -1,7 +1,7 @@
 {
   "name": "@proofable/mcp",
   "version": "0.1.12",
-  "description": "Every AI tool you use knows your work and follows your rules, with a receipt for every action.",
+  "description": "Identity, memory, permissions, and proof for AI agents in every MCP client.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
@@ -32,6 +32,12 @@
     "reusable-proof",
     "portable-proof",
     "oauth",
+    "agent-memory",
+    "agent-governance",
+    "agent-audit",
+    "ai-governance",
+    "post-quantum",
+    "ml-dsa",
     "claude-code",
     "cursor",
     "codex",
