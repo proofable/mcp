@@ -31,7 +31,7 @@ hermes mcp add proofable --url https://mcp.proofable.me/mcp --auth oauth
 hermes mcp login proofable
 ```
 
-When the project has a Proofable runtime mount from `proofable mount <agentId> --apply hermes`, this plugin also loads the mounted agent into the Hermes system prompt at the start of each session. It reads the existing `.hermes/proofable.json` pointer and `.proofable/mount.json` bundle and adds no second schema.
+When the project has a Proofable runtime mount from `proofable mount <agentId> --apply hermes`, this plugin also loads the mounted agent into the Hermes system prompt at the start of each session. It reads the existing `.hermes/proofable.json` pointer and `.proofable/mount.json` bundle and adds no second schema. The plugin registers its three bundled skills (`proofable-setup`, `proofable-integrate`, `proofable-trust-workflow`) for the session as well.
 
 Any client that reads Agent Plugins packages can use this folder as is. `plugin.json` declares the package and `skills/` holds the skills. Register `https://mcp.proofable.me/mcp` as a Streamable HTTP MCP server with OAuth.
 

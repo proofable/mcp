@@ -12,13 +12,71 @@ This module is a reader only. It adds no schema, no roster and no policy.
 from __future__ import annotations
 
 import json
+import logging
 from pathlib import Path
 from typing import Any, Mapping
+
+logger = logging.getLogger(__name__)
 
 POINTER_RELATIVE = Path(".hermes") / "proofable.json"
 MOUNT_SCHEMA = "proofable.runtime-mount.v1"
 SECTION_ID = "proofable.mount"
 MAX_SECTION_CHARS = 4000
+PLUGIN_DIR = Path(__file__).resolve().parent
+
+
+def _read_frontmatter(text: str) -> dict[str, Any]:
+    """Parse the small YAML frontmatter block the bundled skills use."""
+    if not text.startswith("---"):
+        return {}
+    lines = text.splitlines()
+    end = None
+    for index in range(1, len(lines)):
+        if lines[index].strip() == "---":
+            end = index
+            break
+    if end is None:
+        return {}
+    data: dict[str, Any] = {}
+    current: dict[str, Any] | None = None
+    for raw in lines[1:end]:
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        if raw[:1].isspace() and current is not None and ":" in raw:
+            key, value = raw.strip().split(":", 1)
+            current[key.strip()] = value.strip().strip('"').strip("'")
+            continue
+        if ":" not in raw or raw[:1].isspace():
+            continue
+        key, value = raw.split(":", 1)
+        key = key.strip()
+        value = value.strip()
+        if value:
+            data[key] = value.strip('"').strip("'")
+            current = None
+        else:
+            current = {}
+            data[key] = current
+    return data
+
+
+def _register_bundled_skills(ctx) -> None:
+    """Register the plugin's own skills. Native plugins do not scan skills/ on their own."""
+    skills_dir = PLUGIN_DIR / "skills"
+    if not skills_dir.is_dir():
+        return
+    for skill_md in sorted(skills_dir.glob("*/SKILL.md")):
+        try:
+            frontmatter = _read_frontmatter(skill_md.read_text(encoding="utf-8"))
+            name = str(frontmatter.get("name") or skill_md.parent.name)
+            ctx.register_skill(
+                name,
+                skill_md,
+                str(frontmatter.get("description") or ""),
+                frontmatter,
+            )
+        except Exception as exc:
+            logger.warning("proofable-mcp: skill %s skipped: %s", skill_md.parent.name, exc)
 
 
 def _find_mount_root(cwd: str) -> Path | None:
@@ -133,3 +191,4 @@ def register(ctx) -> None:
         position="after_memory",
         max_chars=MAX_SECTION_CHARS,
     )
+    _register_bundled_skills(ctx)
