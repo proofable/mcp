@@ -1,0 +1,52 @@
+name: Registry status
+
+# One-off publisher control for an MCP Registry card version: mark a version
+# deprecated or deleted, or restore it to active. Uses the same GitHub OIDC
+# publisher login as the release workflow.
+
+on:
+  workflow_dispatch:
+    inputs:
+      server:
+        description: Full registry server name
+        required: true
+        default: io.github.proofable/mcp
+      version:
+        description: Version to update
+        required: true
+      status:
+        description: New status
+        type: choice
+        options: [deprecated, deleted, active]
+        required: true
+      message:
+        description: Status message
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  status:
+    if: github.repository == 'proofable/mcp'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install MCP Registry publisher
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz" -o "$RUNNER_TEMP/mcp-publisher.tar.gz"
+          echo "a06c9096dcb9727c13555b6be26c7effa707b01f06a4c561ba7a3635443cf2cc  $RUNNER_TEMP/mcp-publisher.tar.gz" | sha256sum --check
+          tar xzf "$RUNNER_TEMP/mcp-publisher.tar.gz" -C "$RUNNER_TEMP" mcp-publisher
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Set registry status
+        env:
+          SERVER: ${{ inputs.server }}
+          VERSION: ${{ inputs.version }}
+          STATUS: ${{ inputs.status }}
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          set -euo pipefail
+          mcp-publisher login github-oidc
+          mcp-publisher status --status "$STATUS" --message "$MESSAGE" "$SERVER" "$VERSION"
