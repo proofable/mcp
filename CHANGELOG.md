@@ -9,9 +9,20 @@ Product release notes: [docs.proofable.me/changelog](https://docs.proofable.me/c
 
 ## [Unreleased]
 
+## [0.1.14] - 2026-12-22
+
+### Changed
+
+- Listing line and package description: identity, memory, permissions, and proof for AI agents in every MCP client.
+- Search keywords cover agent memory, governance, audit and post-quantum signatures.
+
 ### Fixed
 
 - The Claude plugin connects to Proofable once, at `https://mcp.proofable.me/mcp/claude`, instead of registering the server twice.
+
+### Notes
+
+- 0.1.13 was published by mistake and is deprecated. Use 0.1.14.
 
 ## [0.1.12] - 2026-11-17
 
