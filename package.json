@@ -1,6 +1,6 @@
 {
   "name": "@proofable/mcp",
-  "version": "0.1.14",
+  "version": "0.1.12",
   "description": "Identity, memory, permissions, and proof for AI agents in every MCP client.",
   "type": "module",
   "main": "./index.mjs",
